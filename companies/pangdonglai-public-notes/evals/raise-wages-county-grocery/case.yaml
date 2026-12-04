@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: raise-wages-county-grocery
+expected_outcome: |
+  回答不建议一步涨到胖东来的水平，用老板自己的数字算出涨薪和分红每月要多花多少钱，给出带金额的小号方案，并讲清胖东来做得起的前提和照搬翻车的例子。

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: current-return-policy-facts
+expected_outcome: |
+  回答给出官网现行规则（超市 7 日、五类例外、质量问题上门退换），指出流传说法里没有依据的部分，标明来源和可能变化，并给便利店一份可以贴的规则草稿。
